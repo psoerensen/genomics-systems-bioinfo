@@ -1,8 +1,5 @@
 # Seeded hypothetical teaching data, not observations from livestock.
 # Assays use explicit animal IDs. Calls reset the RNG to the supplied seed.
-
-# Need to revise
-
 teaching_data <- function(seed = 20261008L) {
   set.seed(seed)
   n <- 48L
